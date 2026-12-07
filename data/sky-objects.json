@@ -656,14 +656,14 @@
     "names": ["Pleiades, Seven Sisters or Subaru"],
     "difficultyLevel": "Very Easy",
     "type": "Open cluster",
-    "image": "m45_2024_12_02_03_drizzle_1x_HSV_cropped_scaled.png",
+    "image": "m45_2026_01_04_stacked_merged_scaled.png",
     "scope": "Astro Tech AT60ED",
-    "lights": "98 @ 180 seconds",
+    "lights": "167 @ 60 seconds",
     "camera": "ZWO ASI533mc pro",
     "gain": 101,
     "offset": 10,
-    "filter": "none",
-    "date": "2024/12/02 + 2024/12/03"
+    "filter": "ZWO IR Cut",
+    "date": "2026/12/04"
 }, {
     "messier": "M46",
     "ra": "07 41 46.8",
